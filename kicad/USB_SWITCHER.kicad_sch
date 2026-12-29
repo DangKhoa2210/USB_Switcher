@@ -1,0 +1,1691 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef")
+	(paper "A4")
+	(title_block
+		(title "USB Switcher – Block Diagram")
+		(date "2026-12-25")
+		(rev "A")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 73.66 53.34)
+		(end 99.06 60.96)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 1)
+		)
+		(uuid "02046a5a-9f09-448c-9d48-af74a999e4b1")
+	)
+	(rectangle
+		(start 109.22 68.58)
+		(end 134.366 76.2)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 1)
+		)
+		(uuid "135fd09e-d3ca-4e9d-9b01-11475914936b")
+	)
+	(rectangle
+		(start 29.21 62.23)
+		(end 54.61 69.85)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 1)
+		)
+		(uuid "4d3a0765-f51e-498e-9d49-93ba86dce1f0")
+	)
+	(rectangle
+		(start 80.772 33.274)
+		(end 89.662 40.894)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 229 191 1)
+		)
+		(uuid "82e40fc7-01be-464c-a666-c68c2d179c6c")
+	)
+	(rectangle
+		(start 29.21 82.55)
+		(end 54.61 90.17)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 1)
+		)
+		(uuid "843bc6fa-c3aa-49e6-ac21-14fdd954772c")
+	)
+	(rectangle
+		(start 153.67 68.58)
+		(end 179.07 76.2)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 1)
+		)
+		(uuid "b4c06c13-44d4-4925-9833-3b29c4bbaf61")
+	)
+	(rectangle
+		(start 29.21 44.45)
+		(end 54.61 52.07)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 0 255 255 1)
+		)
+		(uuid "c2ba57a9-110f-469b-b0a0-a9101c41e096")
+	)
+	(text "PWR_MUX_2"
+		(exclude_from_sim no)
+		(at 121.412 72.898 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0f79179d-490b-4611-97bf-7a04664d5c2b")
+	)
+	(text "Upstream_PWR_1"
+		(exclude_from_sim no)
+		(at 41.402 48.768 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "13f314b1-1384-4908-a70e-f1d97e136496")
+	)
+	(text "Auto switching"
+		(exclude_from_sim no)
+		(at 131.572 67.564 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+		)
+		(uuid "53e93f7d-f099-44b9-9655-9d2e04823c9b")
+	)
+	(text "Upstream_PWR_2"
+		(exclude_from_sim no)
+		(at 41.402 66.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "712c099e-c87c-462d-8721-c4678e638547")
+	)
+	(text "MCU"
+		(exclude_from_sim no)
+		(at 85.344 37.592 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "95609200-e0b8-4917-b071-080f13b4fd15")
+	)
+	(text "Type-C PWR"
+		(exclude_from_sim no)
+		(at 41.402 86.614 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "959468b2-9acc-43f9-af31-7fb3598b8704")
+	)
+	(text "PWR_MUX_1"
+		(exclude_from_sim no)
+		(at 85.852 57.658 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "979da43e-37b9-40e5-b344-a41391e910b0")
+	)
+	(text "Control signal"
+		(exclude_from_sim no)
+		(at 88.138 47.244 90)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1588)
+			)
+		)
+		(uuid "ba97176d-a051-4a8e-a0df-1b659fdda41e")
+	)
+	(text "SYS_PWR"
+		(exclude_from_sim no)
+		(at 165.862 72.898 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d4fe7819-ad33-44bd-af86-083c0778a657")
+	)
+	(polyline
+		(pts
+			(xy 99.568 57.404) (xy 121.158 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d6f977-42bf-4254-8f42-b0e788de1eb1")
+	)
+	(wire
+		(pts
+			(xy 195.58 125.73) (xy 195.58 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1686a86a-2333-4614-a166-2f88cb97d45f")
+	)
+	(polyline
+		(pts
+			(xy 138.43 72.898) (xy 149.098 72.898)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1944f19a-55bb-4363-8731-564a525b91ed")
+	)
+	(polyline
+		(pts
+			(xy 138.43 71.882) (xy 149.098 71.882)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27e6d94c-525f-4f5b-8202-d39793bda6d7")
+	)
+	(polyline
+		(pts
+			(xy 121.92 83.566) (xy 121.92 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2872110d-22a4-405e-9444-c2fcee5687d4")
+	)
+	(polyline
+		(pts
+			(xy 85.344 52.578) (xy 86.614 51.308)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d2d9480-a95e-4093-a6c7-c397f9f464a8")
+	)
+	(polyline
+		(pts
+			(xy 70.866 56.388) (xy 69.596 55.118)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f2b4e74-efb7-4ebf-b324-640db4786012")
+	)
+	(polyline
+		(pts
+			(xy 64.262 56.642) (xy 70.358 56.642)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "312a4191-1149-4132-bc27-f4b77796a836")
+	)
+	(polyline
+		(pts
+			(xy 148.336 73.66) (xy 149.606 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f835ff1-92ee-452b-b74d-cc26b902d3b5")
+	)
+	(polyline
+		(pts
+			(xy 65.278 60.706) (xy 65.278 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fa47926-5375-4165-bb20-560fa5866b00")
+	)
+	(polyline
+		(pts
+			(xy 122.682 79.248) (xy 121.412 77.978)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41307ac6-a8ff-487d-b6c5-ec14d91d3696")
+	)
+	(polyline
+		(pts
+			(xy 120.396 66.04) (xy 121.666 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a320636-0d42-4998-9727-a235cbdb0d85")
+	)
+	(polyline
+		(pts
+			(xy 65.278 46.99) (xy 65.278 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a7e77be-ab7e-4152-a26e-84db8e0d03f2")
+	)
+	(polyline
+		(pts
+			(xy 65.278 55.88) (xy 70.358 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6254655b-e22a-4b03-a6e6-8840484bb895")
+	)
+	(wire
+		(pts
+			(xy 213.36 125.73) (xy 213.36 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6615b4c9-31a5-4a48-be5f-6dbf62d51ae3")
+	)
+	(polyline
+		(pts
+			(xy 120.904 83.566) (xy 120.904 78.486)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69d26a65-97d8-432a-9dfd-c45b021371f3")
+	)
+	(polyline
+		(pts
+			(xy 69.596 61.468) (xy 70.866 60.198)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "714edce2-1c9c-49e0-a68f-17ddf75634dc")
+	)
+	(polyline
+		(pts
+			(xy 64.262 59.69) (xy 64.262 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2b50a7-6d21-440e-aa2d-2ee1807c6981")
+	)
+	(polyline
+		(pts
+			(xy 64.262 59.69) (xy 66.04 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aa3a657-d72b-4d6a-84ba-b1cedbe0c74c")
+	)
+	(polyline
+		(pts
+			(xy 69.596 57.658) (xy 70.866 56.388)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c0cb093-e7bb-464a-90dd-074374335959")
+	)
+	(polyline
+		(pts
+			(xy 121.158 57.658) (xy 121.158 61.722)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c133029-02ad-410e-8523-78b88ccf6773")
+	)
+	(polyline
+		(pts
+			(xy 121.92 83.566) (xy 121.92 78.486)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d1b8095-ef4b-4f83-9e63-567929fd710f")
+	)
+	(polyline
+		(pts
+			(xy 122.174 56.134) (xy 122.174 61.722)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e4ddb3f-531a-4e32-a598-ee58a79a7b28")
+	)
+	(polyline
+		(pts
+			(xy 65.278 60.706) (xy 70.358 60.706)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "825f812b-7a3a-47c2-91bb-5e5fd25355da")
+	)
+	(polyline
+		(pts
+			(xy 121.666 67.31) (xy 122.936 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93d2bca2-c799-4567-b298-5227f8c3ea9e")
+	)
+	(wire
+		(pts
+			(xy 222.25 125.73) (xy 222.25 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a043c78-e5ed-494f-9cd4-abb2f08928e8")
+	)
+	(polyline
+		(pts
+			(xy 121.412 77.978) (xy 120.142 79.248)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ba5d593-40bf-47d6-bd73-86459dcfaa45")
+	)
+	(polyline
+		(pts
+			(xy 84.836 41.148) (xy 84.836 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1cbbb6f-d7f1-4453-b167-d7e90a265251")
+	)
+	(wire
+		(pts
+			(xy 204.47 125.73) (xy 204.47 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a94c719d-22f8-4215-b7df-5c39aeed162c")
+	)
+	(polyline
+		(pts
+			(xy 121.158 57.404) (xy 121.158 57.658)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aedd8b4f-604b-47bb-95c5-1072e7530ba8")
+	)
+	(polyline
+		(pts
+			(xy 85.852 41.148) (xy 85.852 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa85446-b8fd-4872-b7d4-259a6b8bbe87")
+	)
+	(polyline
+		(pts
+			(xy 122.174 61.722) (xy 122.174 66.802)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea9e462-936c-4117-ada5-404e3b9f16ff")
+	)
+	(polyline
+		(pts
+			(xy 55.118 64.77) (xy 64.262 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0b22e3d-33b4-4168-824e-b0785e3ab6d6")
+	)
+	(polyline
+		(pts
+			(xy 84.074 51.308) (xy 85.344 52.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d10987e9-9faa-4fef-b32b-4a81eaef9af7")
+	)
+	(polyline
+		(pts
+			(xy 55.118 65.786) (xy 65.278 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2c7870e-5252-4a16-b992-e11b06d36720")
+	)
+	(polyline
+		(pts
+			(xy 149.606 72.39) (xy 148.336 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d64f41d6-ceca-411c-a1ef-18be7d7d30b9")
+	)
+	(polyline
+		(pts
+			(xy 55.118 46.99) (xy 65.278 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8438ba7-293d-433c-8385-458111bb0e80")
+	)
+	(polyline
+		(pts
+			(xy 99.568 56.134) (xy 122.174 56.134)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9782257-6caf-4c74-8d1a-ffdd327fdda7")
+	)
+	(polyline
+		(pts
+			(xy 66.04 59.69) (xy 70.358 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f23e57-4fbb-4335-911d-ffcde3783024")
+	)
+	(polyline
+		(pts
+			(xy 121.158 61.722) (xy 121.158 66.802)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8295e9d-1005-446b-bf94-d16989f7c9cb")
+	)
+	(polyline
+		(pts
+			(xy 54.864 86.36) (xy 120.904 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9385e66-e809-4e73-bfb9-01fdf3850631")
+	)
+	(polyline
+		(pts
+			(xy 64.262 48.006) (xy 64.262 56.642)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed9b451b-005f-489d-b2d7-293dc6d574a0")
+	)
+	(polyline
+		(pts
+			(xy 54.864 87.63) (xy 121.92 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2142da1-ad78-4c11-8b43-cebb61f09f41")
+	)
+	(polyline
+		(pts
+			(xy 120.904 83.566) (xy 120.904 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8fedc04-c166-40e3-b222-ccaaf44e2c9d")
+	)
+	(polyline
+		(pts
+			(xy 121.92 85.09) (xy 121.92 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb3d3c20-3103-4a6c-a5fd-d52dc77c0ab2")
+	)
+	(polyline
+		(pts
+			(xy 70.866 60.198) (xy 69.596 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb9e0dc2-a764-4a9a-bf23-99b6011f0ea0")
+	)
+	(polyline
+		(pts
+			(xy 55.118 48.006) (xy 64.262 48.006)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe675680-f929-4de8-a919-19e9d859c5ff")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 204.47 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a5ac526-6f5d-4025-b78d-01b7ecaf6d25")
+		(property "Reference" "H2"
+			(at 207.01 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 207.01 123.1899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 204.47 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 204.47 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42ec5985-f65e-4fcc-a251-845ce1489a6d")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 222.25 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49616c53-e802-4672-8a9c-07631ca39cce")
+		(property "Reference" "#PWR0197"
+			(at 222.25 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 222.25 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 222.25 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6116528f-741b-48c9-9e56-111b112ce505")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "#PWR0197")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 213.36 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b757de8-2f57-4971-9954-42e258f8663b")
+		(property "Reference" "H3"
+			(at 215.9 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 215.9 123.1899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 213.36 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 213.36 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8888c1cf-2acf-4652-b570-949dbfc3408c")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ed8f686-1485-4062-946b-e83236fd1561")
+		(property "Reference" "#PWR0195"
+			(at 204.47 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f0d9388-7a09-4ef9-a028-c7d5c1eec454")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "#PWR0195")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 222.25 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef79233a-ab77-41c4-b79e-e869443378a7")
+		(property "Reference" "H4"
+			(at 224.79 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 224.79 123.1899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 222.25 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 222.25 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c35d98d-67bd-4202-bd93-30ce01ec852e")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 213.36 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1219d1f-d217-4eaa-9f51-4a65c35c853a")
+		(property "Reference" "#PWR0196"
+			(at 213.36 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90dd8e73-8a57-4aa7-a80b-401988812742")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "#PWR0196")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 195.58 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3fba3dc-449c-46fd-acc7-8d20ef5839e4")
+		(property "Reference" "H1"
+			(at 198.12 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 198.12 123.1899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 195.58 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 195.58 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a567291b-0aff-4228-ba89-5f6ce0d26269")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 195.58 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe75200d-13a5-4797-a0d0-a2b8a79a38fb")
+		(property "Reference" "#PWR0194"
+			(at 195.58 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.58 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 195.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f45cf43-c6e1-4098-81c8-0bfec5ad4a1a")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(reference "#PWR0194")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 193.548 17.526)
+		(size 86.614 82.042)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 0.2)
+		)
+		(uuid "18bbc76e-52ca-4652-8270-c5243ff46b2c")
+		(property "Sheetname" "USB-Hub"
+			(at 219.456 62.7884 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 5 5)
+					(thickness 1)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB-Hub.kicad_sch"
+			(at 195.834 93.5486 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 3 3)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 106.68)
+		(size 170.18 44.196)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 0.2)
+		)
+		(uuid "20bb3510-23a9-40c8-9a8f-17ae4d8947f8")
+		(property "Sheetname" "CH32V203G6U6"
+			(at 72.136 132.9766 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5 5)
+					(thickness 1)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 18.796 145.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 3 3)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 17.272)
+		(size 170.18 82.55)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 0.2)
+		)
+		(uuid "92529181-4584-4fe2-83cc-af7dc4196c2c")
+		(property "Sheetname" "Power_Management"
+			(at 68.072 27.9904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5 5)
+					(thickness 1)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PWR_MAIN.kicad_sch"
+			(at 19.812 93.8026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 3 3)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
