@@ -241,7 +241,15 @@
     },
     "layer_pairs": [],
     "layer_presets": [],
-    "viewports": []
+    "viewports": [
+      {
+        "h": 8110455.225387096,
+        "name": "",
+        "w": 12807332.77679798,
+        "x": 137059013.2851466,
+        "y": 106556143.02791631
+      }
+    ]
   },
   "boards": [],
   "component_class_settings": {
@@ -751,7 +759,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../production/gerber/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -911,7 +919,7 @@
         "uuid": "5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef"
       }
     ],
-    "used_designators": "C57,#PWR200-201",
+    "used_designators": "U3,U7",
     "variants": []
   },
   "sheets": [

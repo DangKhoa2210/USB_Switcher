@@ -1180,13 +1180,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:MF-MSMF250_16X-2"
+		(symbol "easyeda2kicad:TLC-MSMD250_16"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
+			(property "Reference" "U"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1196,7 +1196,7 @@
 					)
 				)
 			)
-			(property "Value" "MF-MSMF250/16X-2"
+			(property "Value" "TLC-MSMD250/16"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1217,7 +1217,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Surface-Mount-Fuses_BOURNS_MF-MSMF250-16X-2_BOURNS-MF-MSMF250-16X-2_C210838.html"
+			(property "Datasheet" "https://lcsc.com/product-detail/PTC-Resettable-Fuses_TLC-Electronic-TLC-MSMD250-16_C262033.html"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1239,7 +1239,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "BOURNS"
+			(property "Manufacturer" "TLC(竞沃)"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1250,7 +1250,7 @@
 					)
 				)
 			)
-			(property "MPN" "MF-MSMF250/16X-2"
+			(property "MPN" "TLC-MSMD250/16"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1261,7 +1261,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C210838"
+			(property "LCSC Part" "C262033"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1283,10 +1283,10 @@
 					)
 				)
 			)
-			(symbol "MF-MSMF250_16X-2_0_1"
+			(symbol "TLC-MSMD250_16_0_1"
 				(rectangle
-					(start -6.35 1.02)
-					(end 6.35 -1.02)
+					(start -5.08 1.27)
+					(end 5.08 -1.02)
 					(stroke
 						(width 0)
 						(type default)
@@ -1308,7 +1308,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -8.89 0 0)
+					(at -7.62 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -1326,7 +1326,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 8.89 0 180)
+					(at 7.62 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -3535,7 +3535,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 190.5) (xy 95.25 190.5)
+			(xy 81.28 190.5) (xy 96.52 190.5)
 		)
 		(stroke
 			(width 0)
@@ -4975,6 +4975,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 190.5) (xy 130.81 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9274d3a-4c9e-414e-b3df-e5ee841adbb2")
+	)
+	(wire
+		(pts
 			(xy 92.71 114.3) (xy 107.95 114.3)
 		)
 		(stroke
@@ -5042,16 +5052,6 @@
 			(type default)
 		)
 		(uuid "e02b9a76-9991-443f-9f87-c51c06efaeae")
-	)
-	(wire
-		(pts
-			(xy 113.03 190.5) (xy 130.81 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e171b82d-2ef2-4cf0-81a8-48244d69c758")
 	)
 	(wire
 		(pts
@@ -8208,119 +8208,6 @@
 			(project "USB_SWITCHER"
 				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/92529181-4584-4fe2-83cc-af7dc4196c2c"
 					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:MF-MSMF250_16X-2")
-		(at 104.14 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2ec66cf5-fe83-4fa3-8c8d-6b411fe9e6b5")
-		(property "Reference" "F5"
-			(at 104.14 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MF-MSMF250/16X-2"
-			(at 104.14 186.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:F1812"
-			(at 104.14 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Surface-Mount-Fuses_BOURNS_MF-MSMF250-16X-2_BOURNS-MF-MSMF250-16X-2_C210838.html"
-			(at 104.14 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "BOURNS"
-			(at 104.14 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MF-MSMF250/16X-2"
-			(at 104.14 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C210838"
-			(at 104.14 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d1eb0bab-58dd-4856-9971-4caa0dfdfcff")
-		)
-		(pin "2"
-			(uuid "c4887cb5-bf28-45bf-8e64-666f1e34309e")
-		)
-		(instances
-			(project "USB_SWITCHER"
-				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/92529181-4584-4fe2-83cc-af7dc4196c2c"
-					(reference "F5")
 					(unit 1)
 				)
 			)
@@ -12333,6 +12220,119 @@
 			(project "USB_SWITCHER"
 				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/92529181-4584-4fe2-83cc-af7dc4196c2c"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:TLC-MSMD250_16")
+		(at 104.14 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90729ee4-e858-4445-8263-f203e38e8636")
+		(property "Reference" "U7"
+			(at 104.14 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLC-MSMD250/16"
+			(at 104.14 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:F1812"
+			(at 104.14 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/PTC-Resettable-Fuses_TLC-Electronic-TLC-MSMD250-16_C262033.html"
+			(at 104.14 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TLC(竞沃)"
+			(at 104.14 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLC-MSMD250/16"
+			(at 104.14 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C262033"
+			(at 104.14 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a063639-2e8d-4311-a3f2-94c926fd33b0")
+		)
+		(pin "2"
+			(uuid "138d099d-db2e-488a-9140-7fc89aad624a")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/92529181-4584-4fe2-83cc-af7dc4196c2c"
+					(reference "U7")
 					(unit 1)
 				)
 			)

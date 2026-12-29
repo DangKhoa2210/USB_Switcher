@@ -1555,14 +1555,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TS3USB221DRCR"
+		(symbol "easyeda2kicad:TS3USB221RSER"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 13.97 0)
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1571,8 +1571,8 @@
 					)
 				)
 			)
-			(property "Value" "TS3USB221DRCR"
-				(at 0 -11.43 0)
+			(property "Value" "TS3USB221RSER"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1581,8 +1581,8 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR"
-				(at 0 -13.97 0)
+			(property "Footprint" "easyeda2kicad:UQFN-10_L2.0-W1.5-P0.50-BL"
+				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1592,8 +1592,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Others_Texas-Instruments_TS3USB221DRCR_Texas-Instruments-TI-TS3USB221DRCR_C324071.html"
-				(at 0 -16.51 0)
+			(property "Datasheet" "https://lcsc.com/product-detail/USB_TI_TS3USB221RSER_TS3USB221RSER_C130085.html"
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1615,7 +1615,7 @@
 				)
 			)
 			(property "Manufacturer" "TI(德州仪器)"
-				(at 0 -19.05 0)
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1625,8 +1625,8 @@
 					)
 				)
 			)
-			(property "MPN" "TS3USB221DRCR"
-				(at 0 -21.59 0)
+			(property "MPN" "TS3USB221RSER"
+				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1636,8 +1636,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C324071"
-				(at 0 -24.13 0)
+			(property "LCSC Part" "C130085"
+				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1647,7 +1647,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Analog Switches / Multiplexers"
+			(property "ki_keywords" "USB ICs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1658,10 +1658,10 @@
 					)
 				)
 			)
-			(symbol "TS3USB221DRCR_0_1"
+			(symbol "TS3USB221RSER_0_1"
 				(rectangle
-					(start -7.62 6.35)
-					(end 7.62 -8.89)
+					(start -7.62 8.13)
+					(end 7.62 -8.13)
 					(stroke
 						(width 0)
 						(type default)
@@ -1671,7 +1671,18 @@
 					)
 				)
 				(circle
-					(center -6.35 5.08)
+					(center -6.35 6.86)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -6.35 6.86)
 					(radius 0.38)
 					(stroke
 						(width 0)
@@ -1682,7 +1693,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -10.16 3.81 0)
+					(at -10.16 5.08 0)
 					(length 2.54)
 					(name "1D+"
 						(effects
@@ -1700,7 +1711,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -10.16 1.27 0)
+					(at -10.16 2.54 0)
 					(length 2.54)
 					(name "1D-"
 						(effects
@@ -1718,7 +1729,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -10.16 -1.27 0)
+					(at -10.16 0 0)
 					(length 2.54)
 					(name "2D+"
 						(effects
@@ -1736,7 +1747,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -10.16 -3.81 0)
+					(at -10.16 -2.54 0)
 					(length 2.54)
 					(name "2D-"
 						(effects
@@ -1754,7 +1765,7 @@
 					)
 				)
 				(pin unspecified line
-					(at -10.16 -6.35 0)
+					(at -10.16 -5.08 0)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -1772,7 +1783,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 -6.35 180)
+					(at 10.16 -5.08 180)
 					(length 2.54)
 					(name "~{OE}"
 						(effects
@@ -1790,7 +1801,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 -3.81 180)
+					(at 10.16 -2.54 180)
 					(length 2.54)
 					(name "D-"
 						(effects
@@ -1808,7 +1819,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 -1.27 180)
+					(at 10.16 0 180)
 					(length 2.54)
 					(name "D+"
 						(effects
@@ -1826,7 +1837,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 1.27 180)
+					(at 10.16 2.54 180)
 					(length 2.54)
 					(name "S"
 						(effects
@@ -1844,7 +1855,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 10.16 3.81 180)
+					(at 10.16 5.08 180)
 					(length 2.54)
 					(name "VCC"
 						(effects
@@ -1854,24 +1865,6 @@
 						)
 					)
 					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 8.89 270)
-					(length 2.54)
-					(name "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3374,16 +3367,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 30.48) (xy 105.41 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8b0c3c6-8f0d-4f73-b698-0ca4d356505f")
-	)
-	(wire
-		(pts
 			(xy 207.01 104.14) (xy 214.63 104.14)
 		)
 		(stroke
@@ -4197,146 +4180,6 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:TS3USB221DRCR")
-		(at 105.41 40.64 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00de4536-ac83-4550-8b8e-a0982ec73210")
-		(property "Reference" "U7"
-			(at 105.41 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS3USB221DRCR"
-			(at 105.41 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR"
-			(at 105.41 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Others_Texas-Instruments_TS3USB221DRCR_Texas-Instruments-TI-TS3USB221DRCR_C324071.html"
-			(at 105.41 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TI(德州仪器)"
-			(at 105.41 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS3USB221DRCR"
-			(at 105.41 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C324071"
-			(at 105.41 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "bbcafe4f-53e7-4a61-a6c0-0996c8d199b3")
-		)
-		(pin "1"
-			(uuid "9817704d-e293-456e-a349-104cf0b6ed44")
-		)
-		(pin "2"
-			(uuid "d665ba1d-5dbb-4d13-baab-9cfce4c6bfcf")
-		)
-		(pin "4"
-			(uuid "4527454e-f922-41ea-90b0-5f34668f811b")
-		)
-		(pin "5"
-			(uuid "4d0a9e8d-20c0-47eb-b13a-0cb9d8231d44")
-		)
-		(pin "9"
-			(uuid "983f0b31-df54-49ff-a128-e062fbe1834a")
-		)
-		(pin "10"
-			(uuid "49f524f7-5214-438b-bae3-6335387c5c93")
-		)
-		(pin "7"
-			(uuid "d5591d3f-5bc9-414e-af44-910b5ff8cee8")
-		)
-		(pin "11"
-			(uuid "ad8ca778-3723-41ef-97e0-15490b5bdc6d")
-		)
-		(pin "6"
-			(uuid "57a96f53-3a61-4735-8755-35ed363bf0b2")
-		)
-		(pin "8"
-			(uuid "9fe7965e-6774-4705-a98b-4530e3e86b2d")
-		)
-		(instances
-			(project "USB_SWITCHER"
-				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/18bbc76e-52ca-4652-8270-c5243ff46b2c/80b2cdbd-b3f3-4153-ac51-6ff14e0b0b15"
-					(reference "U7")
-					(unit 1)
 				)
 			)
 		)
@@ -6613,6 +6456,143 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda2kicad:TS3USB221RSER")
+		(at 105.41 41.91 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a12f8a0e-deeb-461e-8317-4748118cd35e")
+		(property "Reference" "U3"
+			(at 104.902 29.464 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TS3USB221RSER"
+			(at 104.902 32.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:UQFN-10_L2.0-W1.5-P0.50-BL"
+			(at 105.41 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/USB_TI_TS3USB221RSER_TS3USB221RSER_C130085.html"
+			(at 105.41 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 105.41 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS3USB221RSER"
+			(at 105.41 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C130085"
+			(at 105.41 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f2255228-7da6-4da2-98c2-2b252ab10600")
+		)
+		(pin "3"
+			(uuid "be197b61-74ed-4b1c-b658-04f940d47eea")
+		)
+		(pin "6"
+			(uuid "fa1cce48-a685-4fa6-8515-02a96df9d3f1")
+		)
+		(pin "9"
+			(uuid "17ea2fbf-3338-496b-a0f3-612d9dfa551f")
+		)
+		(pin "1"
+			(uuid "6512c20e-f8bc-4f30-aa65-59c1b919a421")
+		)
+		(pin "4"
+			(uuid "3aef1967-9f33-46cd-b0d1-a577506790f5")
+		)
+		(pin "5"
+			(uuid "e347bbe6-176f-499a-8818-eb18ebcae178")
+		)
+		(pin "7"
+			(uuid "789c8b6c-dee9-49ff-aaff-2b4638742736")
+		)
+		(pin "8"
+			(uuid "3b1d5a3a-38ea-4dec-a4a2-69c51cba3a61")
+		)
+		(pin "10"
+			(uuid "dbf5780c-93ab-45ac-a708-bb499453b295")
+		)
+		(instances
+			(project "USB_SWITCHER"
+				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/18bbc76e-52ca-4652-8270-c5243ff46b2c/80b2cdbd-b3f3-4153-ac51-6ff14e0b0b15"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 170.18 132.08 90)
 		(unit 1)
@@ -6925,84 +6905,6 @@
 			(project "USB_SWITCHER"
 				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/18bbc76e-52ca-4652-8270-c5243ff46b2c/80b2cdbd-b3f3-4153-ac51-6ff14e0b0b15"
 					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 105.41 30.48 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b096ec42-5ff3-411a-84ff-9641aa25fca6")
-		(property "Reference" "#PWR086"
-			(at 105.41 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 105.41 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 105.41 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b673cd6c-8220-4696-85f0-bcebc73a1bf3")
-		)
-		(instances
-			(project "USB_SWITCHER"
-				(path "/5ac5e65b-fdd7-4a33-bf1c-2338e1dbacef/18bbc76e-52ca-4652-8270-c5243ff46b2c/80b2cdbd-b3f3-4153-ac51-6ff14e0b0b15"
-					(reference "#PWR086")
 					(unit 1)
 				)
 			)
